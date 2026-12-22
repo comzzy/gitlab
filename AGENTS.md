@@ -3,14 +3,14 @@
 ## Commands
 
 - **Test**: `npm test` or `npm run test`
-- **Lint**: `npm run format:check`
+- **Format code**: `npm run lint:fix`
 - **Fix linting**: `npm run lint:fix`
 - **Release dry run**: `npx semantic-release --no-ci`
 - **Coverage**: Tests include coverage reporting via c8
 
 ## Code Style
 
-- **Node.js Version**: 20.8.1+
+- **Node.js Version**: Requires Node.js >= 26.13 (see `engines.node` in package.json)
 - **Module type**: ES modules (`"type": "module"`)
 - **Formatting**: Prettier with 120 character line width and ES5 trailing commas
 - **Testing**: AVA test framework
@@ -21,13 +21,11 @@
 - **Perform minimal changes**: Focus on the specific issue and make the smallest possible changes
 - **Focus on reviewers**: Write clear, understandable code that is easy to review
 - **Use semantic commits**: Follow conventional commit format (e.g., `feat:`, `fix:`, `docs:`, `test:`)
-- **Run tests and formatting before committing**: Always run `npm test` and `npm run format:check` before making commits
+- **Run tests and formatting before committing**: Always run `npm test` and `npm run lint` before making commits
 
 ## Project Structure
 
-- `src/` - Core library modules
-- `test/` - Test files (using AVA)
-- `index.js` - Main entry point
+- Source code lives in `lib/` (entry point `index.js`), tests in `test/`.
 - Configuration files support semantic-release conventions
 
 ## Testing Requirements
