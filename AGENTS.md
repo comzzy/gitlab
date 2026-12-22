@@ -3,8 +3,9 @@
 ## Commands
 
 - **Test**: `npm test` or `npm run test`
-- **Lint**: `npm run lint`
+- **Lint**: `npm run format:check`
 - **Fix linting**: `npm run lint:fix`
+- **Release dry run**: `npx semantic-release --no-ci`
 - **Coverage**: Tests include coverage reporting via c8
 
 ## Code Style
@@ -20,11 +21,11 @@
 - **Perform minimal changes**: Focus on the specific issue and make the smallest possible changes
 - **Focus on reviewers**: Write clear, understandable code that is easy to review
 - **Use semantic commits**: Follow conventional commit format (e.g., `feat:`, `fix:`, `docs:`, `test:`)
-- **Run tests and formatting before committing**: Always run `npm test` and `npm run lint` before making commits
+- **Run tests and formatting before committing**: Always run `npm test` and `npm run format:check` before making commits
 
 ## Project Structure
 
-- `lib/` - Core library modules
+- `src/` - Core library modules
 - `test/` - Test files (using AVA)
 - `index.js` - Main entry point
 - Configuration files support semantic-release conventions
